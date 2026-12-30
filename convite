@@ -145,7 +145,7 @@
       <div class="info-item">
         <span class="icon">📅</span>
         <div>
-          <span class="info-label">Data</span>
+          <span class="info-label">Data:</span>
           <strong>21 de junho de 2027</strong>
         </div>
       </div>
@@ -153,7 +153,7 @@
       <div class="info-item">
         <span class="icon">⏰</span>
         <div>
-          <span class="info-label">Horário</span>
+          <span class="info-label">Horário:</span>
           <!-- EDITE O HORÁRIO AQUI -->
           <strong>A partir das 19h</strong>
         </div>
@@ -162,20 +162,20 @@
       <div class="info-item">
         <span class="icon">📍</span>
         <div>
-          <span class="info-label">Local</span>
+          <span class="info-label">Local:</span>
           <strong>Rua dos Estados, nº 800</strong>
         </div>
       </div>
     </section>
 
     <nav class="buttons">
-      <!-- EDITE O LINK AQUI: Coloque seu link do WhatsApp, ex: https://wa.me/5511999999999?text=Confirmo%20minha%20presen%C3%A7a! -->
-      <a href="#" target="_blank" class="btn btn-primary">
+      <!-- EDITE O LINK AQUI: Coloque seu link do WhatsApp, ex: https://wa.me/5519998280250?s=t?text=Confirmo%20minha%20presen%C3%A7a! -->
+      <a href="https://wa.me/5519998280250?s=t?text=Confirmo%20minha%20presen%C3%A7a!" target="_blank" class="btn btn-primary">
         ✅ Confirmar Presença
       </a>
 
       <!-- EDITE O LINK AQUI: Coloque o link do Google Maps do endereço -->
-      <a href="#" target="_blank" class="btn btn-secondary">
+      <a href="https://maps.app.goo.gl/C52rLhdFfDfbEyYm8" target="_blank" class="btn btn-secondary">
         🗺️ Ver Localização no Mapa
       </a>
 
